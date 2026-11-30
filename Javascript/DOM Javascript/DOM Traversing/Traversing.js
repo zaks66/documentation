@@ -1,0 +1,9 @@
+- parentElement
+    - parentNode
+    - children
+    - childNodes
+    - firstElementChild
+    - lastElementChild
+    - nextElementSibling
+    - previousElementSibling
+    - closest()
